@@ -1,0 +1,2 @@
+# vcm
+VKV Contests Manager
